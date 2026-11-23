@@ -1,0 +1,14 @@
+{
+  "name": "demo-screencast",
+  "description": "Records an animated HTML demo into a smooth 60 fps MP4 frame by frame, gives chapter timecodes and checks the file, for Vimeo, YouTube, Workspace, Sostav or social posts.",
+  "version": "1.0.0",
+  "author": {
+    "name": "nastassi23",
+    "url": "https://github.com/nastassi23"
+  },
+  "repository": "https://github.com/nastassi23/demo-screencast",
+  "license": "UNLICENSED",
+  "skills": [
+    "./skills/demo-screencast"
+  ]
+}
